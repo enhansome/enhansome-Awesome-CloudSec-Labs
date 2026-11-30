@@ -19,7 +19,7 @@
             "open_issues": 2,
             "owner": "BishopFox",
             "repo": "cloudfoxable",
-            "stars": 481,
+            "stars": 482,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -65,7 +65,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3805,
+            "stars": 3806,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -104,10 +104,10 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-04T12:56:29Z",
-            "open_issues": 9,
+            "open_issues": 10,
             "owner": "ine-labs",
             "repo": "AWSGoat",
-            "stars": 2065,
+            "stars": 2066,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -212,7 +212,7 @@
             "open_issues": 6,
             "owner": "Semperis",
             "repo": "EntraGoat",
-            "stars": 1034,
+            "stars": 1036,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -233,7 +233,7 @@
             "open_issues": 0,
             "owner": "mvelazc0",
             "repo": "BadZure",
-            "stars": 537,
+            "stars": 538,
             "topics": [
               "attack-path",
               "azure",
@@ -421,7 +421,7 @@
             "open_issues": 28,
             "owner": "madhuakula",
             "repo": "kubernetes-goat",
-            "stars": 5967,
+            "stars": 5969,
             "topics": [
               "blueteam",
               "cloud-native",
@@ -671,7 +671,7 @@
             "open_issues": 2,
             "owner": "BishopFox",
             "repo": "cloudfoxable",
-            "stars": 481,
+            "stars": 482,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -717,7 +717,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3805,
+            "stars": 3806,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -756,10 +756,10 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-04T12:56:29Z",
-            "open_issues": 9,
+            "open_issues": 10,
             "owner": "ine-labs",
             "repo": "AWSGoat",
-            "stars": 2065,
+            "stars": 2066,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -870,7 +870,7 @@
             "open_issues": 6,
             "owner": "Semperis",
             "repo": "EntraGoat",
-            "stars": 1034,
+            "stars": 1036,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -891,7 +891,7 @@
             "open_issues": 0,
             "owner": "mvelazc0",
             "repo": "BadZure",
-            "stars": 537,
+            "stars": 538,
             "topics": [
               "attack-path",
               "azure",
@@ -1007,7 +1007,7 @@
             "open_issues": 28,
             "owner": "madhuakula",
             "repo": "kubernetes-goat",
-            "stars": 5967,
+            "stars": 5969,
             "topics": [
               "blueteam",
               "cloud-native",
@@ -1243,7 +1243,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:50:32.238Z",
+    "last_updated": "2026-11-30T19:41:23.008Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome free cloud native security learning labs.  Includes CTF, self-hosted workshops, guided vulnerability labs, and research labs. ",
@@ -1255,7 +1255,7 @@
       "open_issues": 6,
       "owner": "iknowjason",
       "repo": "Awesome-CloudSec-Labs",
-      "stars": 2220,
+      "stars": 2222,
       "topics": []
     },
     "original_repository_sha": "00d740d711ab5a5921b4bfe62c44d50b4492a0ed",
