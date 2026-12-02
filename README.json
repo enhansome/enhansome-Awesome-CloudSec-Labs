@@ -65,7 +65,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3806,
+            "stars": 3808,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -316,7 +316,7 @@
             "open_issues": 6,
             "owner": "ine-labs",
             "repo": "AzureGoat",
-            "stars": 975,
+            "stars": 976,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -462,7 +462,7 @@
             "open_issues": 4,
             "owner": "raesene",
             "repo": "kube_security_lab",
-            "stars": 289,
+            "stars": 290,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -514,7 +514,7 @@
             "open_issues": 62,
             "owner": "bridgecrewio",
             "repo": "terragoat",
-            "stars": 1327,
+            "stars": 1328,
             "topics": [
               "aws-security",
               "azure-security",
@@ -585,7 +585,7 @@
             "open_issues": 0,
             "owner": "cider-security-research",
             "repo": "cicd-goat",
-            "stars": 2339,
+            "stars": 2338,
             "topics": [
               "appsec",
               "cicd",
@@ -717,7 +717,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3806,
+            "stars": 3808,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -938,7 +938,7 @@
             "open_issues": 6,
             "owner": "ine-labs",
             "repo": "AzureGoat",
-            "stars": 975,
+            "stars": 976,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -1048,7 +1048,7 @@
             "open_issues": 4,
             "owner": "raesene",
             "repo": "kube_security_lab",
-            "stars": 289,
+            "stars": 290,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:16.120Z"
@@ -1112,7 +1112,7 @@
             "open_issues": 62,
             "owner": "bridgecrewio",
             "repo": "terragoat",
-            "stars": 1327,
+            "stars": 1328,
             "topics": [
               "aws-security",
               "azure-security",
@@ -1195,7 +1195,7 @@
             "open_issues": 0,
             "owner": "cider-security-research",
             "repo": "cicd-goat",
-            "stars": 2339,
+            "stars": 2338,
             "topics": [
               "appsec",
               "cicd",
@@ -1243,7 +1243,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:41:23.008Z",
+    "last_updated": "2026-12-02T03:28:12.087Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome free cloud native security learning labs.  Includes CTF, self-hosted workshops, guided vulnerability labs, and research labs. ",
